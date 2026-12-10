@@ -1,0 +1,114 @@
+{
+  "ablation_control": "fixed_choice_after_identical_v1_screening",
+  "accounts": {
+    "continuation_calls": 72,
+    "finite_shot_calls": 0,
+    "ideal_calls": 39,
+    "ideal_preview_calls": 39,
+    "noisy_calls": 81,
+    "objective_computation_seconds": 25.483088500099257,
+    "sampled_training_shots": 82944,
+    "screen_shots": 9216,
+    "selection_noisy_calls": 9,
+    "selector_screen_seconds": 3.982821999990847,
+    "total_training_calls": 120
+  },
+  "actual_N": 1,
+  "actual_p": 1,
+  "arm": "forced_no_auxiliary",
+  "best_training_score": 14.54749177631579,
+  "compiled_depth": 100,
+  "effective_circuit_parameters": 2,
+  "elapsed_training_seconds": 29.465910500090104,
+  "environment": "device_noisy",
+  "forced_candidate": "no_auxiliary",
+  "fpc_nominal_parameters": 3,
+  "graph_id": "c5_n10_seed95002",
+  "ideal_at_trained": 0.7915996930847766,
+  "initial_params": [
+    0.3956862620727283,
+    0.8608253275371366,
+    0.22845653602580304
+  ],
+  "kind": "new_heldout",
+  "layer_count": 1,
+  "native_two_qubit_gates": 102,
+  "nominal_optimizer_parameters": 3,
+  "optimal_probability": 0.015619999999999998,
+  "optimizer": "SPSA",
+  "optimizer_calls_final": 72,
+  "optimizer_status": "SPSA fixed-gain pilot",
+  "paired_screening_seed_policy": "Same input seeds for all four arms; candidate-specific preview and screen saved separately per arm",
+  "params": [
+    0.8809642682889952,
+    0.11609781524424423,
+    0.7188512443119334
+  ],
+  "phase_evaluations": [
+    {
+      "actual_calls": 12,
+      "candidate": "original_uniform_z",
+      "cap": 12,
+      "environment": "ideal",
+      "role": "preview_original_uniform_z"
+    },
+    {
+      "actual_calls": 12,
+      "candidate": "no_auxiliary",
+      "cap": 12,
+      "environment": "ideal",
+      "role": "preview_no_auxiliary"
+    },
+    {
+      "actual_calls": 12,
+      "candidate": "centered_triangle_z",
+      "cap": 12,
+      "environment": "ideal",
+      "role": "preview_centered_triangle_z"
+    },
+    {
+      "actual_calls": 72,
+      "candidate": "no_auxiliary",
+      "cap": 72,
+      "environment": "device_noisy",
+      "role": "final"
+    }
+  ],
+  "protocol_sha256": "77530cb11dc686aa5be1155f7e7802b4cf85f9f71d529c60767621c2c1271ea4",
+  "qaoa_nominal_parameters": 2,
+  "ratio": 0.7453410526315787,
+  "restart": 0,
+  "selected_candidate": "no_auxiliary",
+  "selection_decisions": [
+    {
+      "candidate": "no_auxiliary",
+      "eligible": false,
+      "extra_noise_drop": 0.0,
+      "gain": 0.002192982456139636,
+      "gain_sem": 0.003415663325956144,
+      "required_gain": 0.006694700118874041,
+      "resource_ok": true,
+      "score": -0.004501717662734405
+    },
+    {
+      "candidate": "centered_triangle_z",
+      "eligible": true,
+      "extra_noise_drop": 0.0236406592095858,
+      "gain": 0.053368283991226284,
+      "gain_sem": 0.003362327439324371,
+      "required_gain": 0.006590161781075767,
+      "resource_ok": true,
+      "score": 0.04086795740775406
+    }
+  ],
+  "selection_decisions_semantics": "Original frozen V1 evaluation and ranking, before optional forced-choice override",
+  "sem": 0.0005424926673796448,
+  "session_wall_seconds": 30.352029600006063,
+  "training_environment": "device_noisy",
+  "training_runtime_definition": "Sum of checkpointed objective and selector sample durations; excludes setup/optimizer overhead",
+  "training_shots": 1024,
+  "v1_recommended_candidate": "centered_triangle_z",
+  "validation_shots": 50000,
+  "validation_shots_per_repeat": 10000,
+  "version": "CSC689_C5_FROZEN_SELECTION_ABLATION_V1_20261117"
+}

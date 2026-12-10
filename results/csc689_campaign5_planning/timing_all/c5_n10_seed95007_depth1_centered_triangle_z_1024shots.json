@@ -1,0 +1,11 @@
+{
+  "candidate": "centered_triangle_z",
+  "compile_all_candidates_seconds": 0.3564560000086203,
+  "depth": 1,
+  "graph_id": "c5_n10_seed95007",
+  "native_two_qubit_gates": 107,
+  "purpose": "Preflight runtime ONLY; no performance outcome retained",
+  "sample_seconds": 9.84884140000213,
+  "sample_shots": 1024,
+  "version": "CSC689_C5_GRAPH_PREFLIGHT_V1_20261117"
+}

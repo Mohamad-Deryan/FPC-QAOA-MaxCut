@@ -1,0 +1,11 @@
+{
+  "candidate": "QAOA_p2",
+  "compile_all_candidates_seconds": 0.4222387000336312,
+  "depth": 2,
+  "graph_id": "c5_n10_seed95010",
+  "native_two_qubit_gates": 260,
+  "purpose": "Preflight runtime ONLY; no performance outcome retained",
+  "sample_seconds": 0.49474980001104996,
+  "sample_shots": 1024,
+  "version": "CSC689_C5_GRAPH_PREFLIGHT_V1_20261117"
+}

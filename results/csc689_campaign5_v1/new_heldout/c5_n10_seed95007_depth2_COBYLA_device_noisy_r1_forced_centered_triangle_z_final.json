@@ -1,0 +1,114 @@
+{
+  "ablation_control": "fixed_choice_after_identical_v1_screening",
+  "accounts": {
+    "continuation_calls": 31,
+    "finite_shot_calls": 0,
+    "ideal_calls": 39,
+    "ideal_preview_calls": 39,
+    "noisy_calls": 40,
+    "objective_computation_seconds": 612.2134738002787,
+    "sampled_training_shots": 40960,
+    "screen_shots": 9216,
+    "selection_noisy_calls": 9,
+    "selector_screen_seconds": 179.67013210005825,
+    "total_training_calls": 79
+  },
+  "actual_N": 2,
+  "actual_p": 2,
+  "arm": "forced_centered_triangle_z",
+  "best_training_score": 12.8828125,
+  "compiled_depth": 206,
+  "effective_circuit_parameters": 3,
+  "elapsed_training_seconds": 791.883605900337,
+  "environment": "device_noisy",
+  "forced_candidate": "centered_triangle_z",
+  "fpc_nominal_parameters": 3,
+  "graph_id": "c5_n10_seed95007",
+  "ideal_at_trained": 0.6234763429057809,
+  "initial_params": [
+    0.5910845768178629,
+    0.2716741416036771,
+    0.4111582292760273
+  ],
+  "kind": "new_heldout",
+  "layer_count": 2,
+  "native_two_qubit_gates": 251,
+  "nominal_optimizer_parameters": 3,
+  "optimal_probability": 0.00394,
+  "optimizer": "COBYLA",
+  "optimizer_calls_final": 31,
+  "optimizer_status": "Return from COBYLA because the trust region radius reaches its lower bound.",
+  "paired_screening_seed_policy": "Same input seeds for all four arms; candidate-specific preview and screen saved separately per arm",
+  "params": [
+    0.7236517710842139,
+    0.5295703120573302,
+    0.6436535357026804
+  ],
+  "phase_evaluations": [
+    {
+      "actual_calls": 12,
+      "candidate": "original_uniform_z",
+      "cap": 12,
+      "environment": "ideal",
+      "role": "preview_original_uniform_z"
+    },
+    {
+      "actual_calls": 12,
+      "candidate": "no_auxiliary",
+      "cap": 12,
+      "environment": "ideal",
+      "role": "preview_no_auxiliary"
+    },
+    {
+      "actual_calls": 12,
+      "candidate": "centered_triangle_z",
+      "cap": 12,
+      "environment": "ideal",
+      "role": "preview_centered_triangle_z"
+    },
+    {
+      "actual_calls": 31,
+      "candidate": "centered_triangle_z",
+      "cap": 72,
+      "environment": "device_noisy",
+      "role": "final"
+    }
+  ],
+  "protocol_sha256": "77530cb11dc686aa5be1155f7e7802b4cf85f9f71d529c60767621c2c1271ea4",
+  "qaoa_nominal_parameters": 4,
+  "ratio": 0.6537357894736837,
+  "restart": 1,
+  "selected_candidate": "centered_triangle_z",
+  "selection_decisions": [
+    {
+      "candidate": "no_auxiliary",
+      "eligible": false,
+      "extra_noise_drop": 0.004413293694867981,
+      "gain": 0.004505893640350589,
+      "gain_sem": 0.0035343086200058356,
+      "required_gain": 0.006927244895211438,
+      "resource_ok": true,
+      "score": -0.0035246746785778443
+    },
+    {
+      "candidate": "centered_triangle_z",
+      "eligible": false,
+      "extra_noise_drop": 0.006797227934930983,
+      "gain": 0.0018160635964921124,
+      "gain_sem": 0.0035884018683617455,
+      "required_gain": 0.007033267661989021,
+      "resource_ok": true,
+      "score": -0.006916511049229654
+    }
+  ],
+  "selection_decisions_semantics": "Original frozen V1 evaluation and ranking, before optional forced-choice override",
+  "sem": 0.0006011178801158778,
+  "session_wall_seconds": 792.6919777999865,
+  "training_environment": "device_noisy",
+  "training_runtime_definition": "Sum of checkpointed objective and selector sample durations; excludes setup/optimizer overhead",
+  "training_shots": 1024,
+  "v1_recommended_candidate": "original_uniform_z",
+  "validation_shots": 50000,
+  "validation_shots_per_repeat": 10000,
+  "version": "CSC689_C5_FROZEN_SELECTION_ABLATION_V1_20261117"
+}

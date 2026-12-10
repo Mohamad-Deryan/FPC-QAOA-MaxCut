@@ -1,3 +1,9 @@
+## Reproducibility Instructions
+
+For installation, implementation verification and experimental
+execution, see the [Reproducibility Guide](reproducibility/README.md).
+
+
 # Noise-Aware Auxiliary Hamiltonian Selection in Fixed-Parameter-Count QAOA for MaxCut
 
 **Author:** Mohamad Darian  

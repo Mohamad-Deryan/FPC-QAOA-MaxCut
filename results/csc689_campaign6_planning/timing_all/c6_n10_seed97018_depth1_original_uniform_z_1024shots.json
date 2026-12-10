@@ -1,0 +1,12 @@
+{
+  "candidate": "original_uniform_z",
+  "compile_all_candidates_seconds": 0.2824982000165619,
+  "depth": 1,
+  "graph_id": "c6_n10_seed97018",
+  "native_two_qubit_gates": 104,
+  "purpose": "COST-ONLY; sampled counts discarded; no MaxCut score or ranking",
+  "sample_seconds": 0.1598012000322342,
+  "seed": 97018,
+  "training_shots": 1024,
+  "version": "CSC689_C6_COST_PREFLIGHT_V1_20261118"
+}
