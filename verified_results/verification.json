@@ -1,0 +1,171 @@
+{
+  "archive_sha256": "78c0755429b3b09bb8f25405514ba087e6b9a587144caf78b07ff4d5d62ea28a",
+  "campaigns": [
+    {
+      "campaign": 1,
+      "records": 84,
+      "conditions": 21,
+      "graphs": 7,
+      "calls": 8346,
+      "training_shots": 6948864,
+      "validation_shots": 4200000
+    },
+    {
+      "campaign": 2,
+      "records": 96,
+      "conditions": 24,
+      "graphs": 2,
+      "calls": 8595,
+      "training_shots": 4622336,
+      "validation_shots": 3200000
+    },
+    {
+      "campaign": 3,
+      "records": 312,
+      "conditions": 78,
+      "graphs": 5,
+      "calls": 22334,
+      "training_shots": 8697856,
+      "validation_shots": 9600000
+    },
+    {
+      "campaign": 4,
+      "records": 208,
+      "conditions": 52,
+      "graphs": 6,
+      "calls": 15828,
+      "training_shots": 12147712,
+      "validation_shots": 10400000
+    },
+    {
+      "campaign": 5,
+      "records": 320,
+      "conditions": 80,
+      "graphs": 8,
+      "calls": 31755,
+      "training_shots": 19737600,
+      "validation_shots": 16000000
+    },
+    {
+      "campaign": 6,
+      "records": 352,
+      "conditions": 88,
+      "graphs": 16,
+      "calls": 29805,
+      "training_shots": 21148672,
+      "validation_shots": 17600000
+    }
+  ],
+  "verified_sampled_records": 1136,
+  "verified_validation_distributions": 5680,
+  "max_ratio_residual": 6.772360450213455e-15,
+  "C6_graph_equal_means": {
+    "auxiliary_selection_FPC_V1": 0.7471242323209981,
+    "practical_no_auxiliary_72": 0.7469346114238821,
+    "practical_no_auxiliary_81": 0.7468368468408558,
+    "screened_forced_no_auxiliary": 0.7469346114238821
+  },
+  "C6_training_seconds": {
+    "auxiliary_selection_FPC_V1": 183.39029774437157,
+    "practical_no_auxiliary_72": 148.12697953634714,
+    "practical_no_auxiliary_81": 150.87945174891502,
+    "screened_forced_no_auxiliary": 183.62343563070053
+  },
+  "C6_time_saving": 0.19228562602138366,
+  "C5_statistics": [
+    {
+      "control": "forced_original_uniform_z",
+      "n": 8,
+      "mean": 0.009464873050682063,
+      "lower": 0.004000776268406576,
+      "upper": 0.01492896983295755,
+      "p": 0.004596188870592743,
+      "signflip_p": 0.015625,
+      "holm_p": 0.01378856661177823
+    },
+    {
+      "control": "forced_no_auxiliary",
+      "n": 8,
+      "mean": 0.0032171253654969395,
+      "lower": -0.00630232294023428,
+      "upper": 0.01273657367122816,
+      "p": 0.4504740462548404,
+      "signflip_p": 0.6171875,
+      "holm_p": 0.4504740462548404
+    },
+    {
+      "control": "forced_centered_triangle_z",
+      "n": 8,
+      "mean": 0.0221677201510721,
+      "lower": 0.0074224037288458215,
+      "upper": 0.03691303657329838,
+      "p": 0.009282437853304156,
+      "signflip_p": 0.0078125,
+      "holm_p": 0.01856487570660831
+    }
+  ],
+  "C5_depth2_balanced_statistics": [
+    {
+      "control": "forced_original_uniform_z",
+      "n": 8,
+      "mean": 0.0033733150584795285,
+      "lower": -0.0023636157221109495,
+      "upper": 0.009110245839070007,
+      "p": 0.20701157590180927,
+      "signflip_p": 0.25,
+      "holm_p": 0.41402315180361854
+    },
+    {
+      "control": "forced_no_auxiliary",
+      "n": 8,
+      "mean": 0.00041807565789447193,
+      "lower": -0.00933767980722154,
+      "upper": 0.010173831123010483,
+      "p": 0.9221266630830111,
+      "signflip_p": 0.921875,
+      "holm_p": 0.9221266630830111
+    },
+    {
+      "control": "forced_centered_triangle_z",
+      "n": 8,
+      "mean": 0.007055285818713633,
+      "lower": -0.0014477136857256913,
+      "upper": 0.015558285323152957,
+      "p": 0.09054908280038414,
+      "signflip_p": 0.015625,
+      "holm_p": 0.2716472484011524
+    }
+  ],
+  "C6_statistics": [
+    {
+      "control": "screened_forced_no_auxiliary",
+      "n": 16,
+      "mean": 0.00018962089711603819,
+      "lower": -0.009615136995119254,
+      "upper": 0.009994378789351329,
+      "p": 0.9676629528092724,
+      "signflip_p": 0.9705810546875
+    },
+    {
+      "control": "practical_no_auxiliary_72",
+      "n": 16,
+      "mean": 0.00018962089711603819,
+      "lower": -0.009615136995119254,
+      "upper": 0.009994378789351329,
+      "p": 0.9676629528092724,
+      "signflip_p": 0.9705810546875,
+      "holm_p": 1.0
+    },
+    {
+      "control": "practical_no_auxiliary_81",
+      "n": 16,
+      "mean": 0.0002873854801422887,
+      "lower": -0.009518079227599424,
+      "upper": 0.010092850187884,
+      "p": 0.9510133597503421,
+      "signflip_p": 0.955322265625,
+      "holm_p": 1.0
+    }
+  ],
+  "limitations": "C1 uses saved checkpoint ratios; ideal final ratios read from saved results; no independent noisy optimization rerun; recorded timing excludes overhead."
+}

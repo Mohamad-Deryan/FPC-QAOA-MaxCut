@@ -1,0 +1,566 @@
+{
+  "arms": [
+    "standard_QAOA_p2",
+    "original_FPC_noisy_only",
+    "original_FPC_hybrid_preview",
+    "auxiliary_selection_FPC_V1"
+  ],
+  "c2_protocol_sha256": "3bd917e2dc797f684e555944a87a1c1d74f84f84991e681adf86245c2acb55ed",
+  "development_pilot": {
+    "depth": 3,
+    "environment": "device_noisy",
+    "graph_id": "n8_seed3",
+    "optimizer": "COBYLA"
+  },
+  "graphs": [
+    {
+      "degree": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "id": "c3_n8_seed71001",
+      "isomorphic_to_legacy_graph": true,
+      "maxcut_optimum": 12,
+      "n": 8,
+      "seed": 71001
+    },
+    {
+      "degree": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "id": "c3_n8_seed71002",
+      "isomorphic_to_legacy_graph": true,
+      "maxcut_optimum": 12,
+      "n": 8,
+      "seed": 71002
+    },
+    {
+      "degree": 4,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "id": "c3_n8_seed71003",
+      "isomorphic_to_legacy_graph": true,
+      "maxcut_optimum": 12,
+      "n": 8,
+      "seed": 71003
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c3_n10_seed81001",
+      "isomorphic_to_legacy_graph": false,
+      "maxcut_optimum": 18,
+      "n": 10,
+      "seed": 81001
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c3_n10_seed81002",
+      "isomorphic_to_legacy_graph": false,
+      "maxcut_optimum": 18,
+      "n": 10,
+      "seed": 81002
+    }
+  ],
+  "notice": "Depth-study graphs chosen by deterministic seed search for distinct C3 isomorphism classes; prior overlap recorded; no outcome filtering.",
+  "original_manifest_sha256": "5280e090a371216f442f4e82f25dd61809231166e12d3a6cbf026f2e82dbec5b",
+  "settings": {
+    "backend": "FakeGuadalupeV2",
+    "baseline_final_calls": 81,
+    "compiler_level": 2,
+    "compiler_seed": 2027,
+    "cvar_alpha": 0.95,
+    "depths": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10
+    ],
+    "fpc_T": 4.0,
+    "fpc_fixed_schedule_coordinates": 3,
+    "hybrid_ideal_starts": 3,
+    "n10_env_by_depth": {
+      "1": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "10": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "2": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "3": [
+        "ideal"
+      ],
+      "5": [
+        "ideal"
+      ],
+      "7": [
+        "ideal"
+      ]
+    },
+    "n10_graph_count": 2,
+    "n8_env_by_depth": {
+      "1": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "10": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "2": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "3": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "5": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ],
+      "7": [
+        "ideal",
+        "finite_shot",
+        "device_noisy"
+      ]
+    },
+    "n8_graph_count": 3,
+    "note": "Original frozen V1 noisy screening retained even for ideal and finite-shot continuation.",
+    "optimizer": "COBYLA",
+    "preview_calls_per_start": 12,
+    "qaoa_variables": "2 * layer_count",
+    "restart": 0,
+    "selector_continuation_calls": 72,
+    "selector_screen_repetitions": 3,
+    "selector_total_budget": 120,
+    "simulator_method": "density_matrix",
+    "training_shots_per_sampled_call": 1024,
+    "validation_repeats": 5,
+    "validation_shots_per_repeat": 10000
+  },
+  "source_sha256": {
+    "csc689_campaign2_runner_v1.py": "8c0b9d493b185d7176522910cd1540dbdcb1f18b88e1b1ad25b02b70260c4f6f",
+    "csc689_campaign3_depth_probe_v1.py": "8f165d0f496799218e84f05920b749c243aee59731fc26f6714e98fac2fca3c1",
+    "csc689_campaign3_runner_v1.py": "84ea85e276571b9ef1ab680e0443247a548eecf0d1c53bf7331f3f258408f0e1",
+    "csc689_checkpointed_benchmark_v1.py": "8468f760037afa48484e4b909189eaf824a2b5df8197635919be0cf76c71704a",
+    "csc689_optimizer_budget_pilot_v1.py": "b5767a70f7d18d9b3bcf79c803c195484c5fbfa9d4f71e6105eab1ad77db59b1",
+    "cvar_objective.py": "d2736d4a4f65bb392b84862504e73ad64c4735a1b99ca04ef143e33e822ed04f",
+    "fpc_auxiliary_candidates.py": "4c4d5c38b78e6e6f551af7b52710f0a29f9bd95feec717aa6aec75581cc5e68e",
+    "fpc_auxiliary_selection_policy.py": "b581e921414b98e739485a5d28edef5dde46ee408815c80430a8a7bf250c1705",
+    "fpc_schedules.py": "ef64473afdefa71fdc8f878dfc12256d760ccb370989aaa1560a27eb3f964f1a",
+    "maxcut_classical.py": "faff34a9a2cfb00de50420e115862436be7b7121772930870e2e55599ec4618f",
+    "qaoa_core.py": "8e5d9f7d70636dccc61aa52f6a11cdbb89e70d2b8b5fc1270cd467049dd6a996"
+  },
+  "status": "frozen_before_campaign3_evaluation",
+  "version": "CSC689_C3_FROZEN_DEPTH_V1_20261111"
+}

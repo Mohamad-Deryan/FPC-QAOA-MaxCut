@@ -1,0 +1,698 @@
+{
+  "graph_selection": "first six new nonisomorphic 10-vertex 5-regular graphs in seed order; no performance or runtime filtering",
+  "graphs": [
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92000",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92000,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92002",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92002,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92003",
+      "maxcut_optimum": 17,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92003,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92005",
+      "maxcut_optimum": 20,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92005,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92007",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92007,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92008",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92008,
+      "selector_candidate_count_not_screened": true
+    }
+  ],
+  "notice": "Do NOT analyze performance on candidate graphs until the complete protocol is frozen.",
+  "prior_protocol_sha256": {
+    "campaign1": "5280e090a371216f442f4e82f25dd61809231166e12d3a6cbf026f2e82dbec5b",
+    "campaign2": "3bd917e2dc797f684e555944a87a1c1d74f84f84991e681adf86245c2acb55ed",
+    "campaign3": "4a7f90187853f99e5cfd23ef690006af4bac92c2ac476bcb76f3f339cceca3d8"
+  },
+  "proposed_primary_design": {
+    "algorithm_runs": 288,
+    "arms": 4,
+    "depths": [
+      1,
+      2
+    ],
+    "environments": [
+      "device_noisy"
+    ],
+    "four_arm_units": 72,
+    "graph_classes": 6,
+    "optimizers": [
+      "COBYLA",
+      "SPSA"
+    ],
+    "primary_contrast": "V1 minus hybrid FPC, paired within graph/depth/optimizer/restart",
+    "restarts": 3
+  },
+  "status": "PREFLIGHT_CANDIDATES_NOT_CAMPAIGN4_FROZEN_PROTOCOL",
+  "version": "CSC689_C4_GRAPH_PREFLIGHT_20261115_V1"
+}

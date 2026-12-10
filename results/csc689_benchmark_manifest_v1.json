@@ -1,0 +1,1091 @@
+{
+  "protocol_id": "CSC689_AUX_FPC_V1",
+  "status": "frozen_for_evaluation",
+  "development_graphs": [
+    {
+      "id": "n6_seed0",
+      "n": 6,
+      "degree": 3,
+      "seed": 0,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "maxcut_optimum": 7,
+      "centered_triangle_available": false
+    },
+    {
+      "id": "n6_seed1",
+      "n": 6,
+      "degree": 3,
+      "seed": 1,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "maxcut_optimum": 9,
+      "centered_triangle_available": false
+    },
+    {
+      "id": "n8_seed0",
+      "n": 8,
+      "degree": 4,
+      "seed": 0,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "maxcut_optimum": 12,
+      "centered_triangle_available": true
+    },
+    {
+      "id": "n8_seed2",
+      "n": 8,
+      "degree": 4,
+      "seed": 2,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "maxcut_optimum": 12,
+      "centered_triangle_available": true
+    },
+    {
+      "id": "n8_seed3",
+      "n": 8,
+      "degree": 4,
+      "seed": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "maxcut_optimum": 14,
+      "centered_triangle_available": true
+    }
+  ],
+  "held_out_graphs": [
+    {
+      "id": "n8_seed8",
+      "n": 8,
+      "degree": 4,
+      "seed": 8,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "maxcut_optimum": 12,
+      "centered_triangle_available": false
+    },
+    {
+      "id": "n8_seed26",
+      "n": 8,
+      "degree": 4,
+      "seed": 26,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "maxcut_optimum": 12,
+      "centered_triangle_available": false
+    },
+    {
+      "id": "n10_seed0",
+      "n": 10,
+      "degree": 5,
+      "seed": 0,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "maxcut_optimum": 19,
+      "centered_triangle_available": true
+    },
+    {
+      "id": "n10_seed1",
+      "n": 10,
+      "degree": 5,
+      "seed": 1,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "maxcut_optimum": 18,
+      "centered_triangle_available": true
+    },
+    {
+      "id": "n10_seed2",
+      "n": 10,
+      "degree": 5,
+      "seed": 2,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "maxcut_optimum": 19,
+      "centered_triangle_available": true
+    },
+    {
+      "id": "n10_seed3",
+      "n": 10,
+      "degree": 5,
+      "seed": 3,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "maxcut_optimum": 19,
+      "centered_triangle_available": true
+    },
+    {
+      "id": "n10_seed4",
+      "n": 10,
+      "degree": 5,
+      "seed": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "maxcut_optimum": 19,
+      "centered_triangle_available": true
+    }
+  ],
+  "algorithm": {
+    "fpc_N": 2,
+    "fpc_T": 4.0,
+    "cvar_alpha": 0.95,
+    "candidates": [
+      "original_uniform_z",
+      "no_auxiliary",
+      "centered_triangle_z"
+    ],
+    "fallback": "original_uniform_z",
+    "missing_candidate_rule": "Omit unavailable graph-derived candidates",
+    "policy_thresholds": {
+      "min_gain": 0.005,
+      "confidence_z": 1.96,
+      "max_2q_ratio": 1.05,
+      "max_depth_ratio": 1.05,
+      "noise_drop_weight": 0.25,
+      "resource_weight": 0.02
+    }
+  },
+  "simulation": {
+    "backend": "FakeGuadalupeV2",
+    "compiler_level": 2,
+    "compiler_seed": 2027,
+    "training_shots_per_noisy_call": 1024,
+    "validation_repeats": 5,
+    "validation_shots_per_repeat": 10000
+  },
+  "optimizer": {
+    "method": "COBYLA",
+    "rhobeg": 0.2,
+    "tol": 1e-05,
+    "parameter_bounds": [
+      0.0,
+      1.0
+    ],
+    "planned_independent_training_restarts": 3
+  },
+  "budget_caps": {
+    "total_calls": 120,
+    "selector_ideal_preview_max": 39,
+    "selector_noisy_screen_max": 9,
+    "selector_noisy_continuation_max": 72,
+    "selector_total_noisy_max": 81,
+    "hybrid_original_ideal_preview_max": 39,
+    "hybrid_original_noisy_max": 81
+  },
+  "comparators": [
+    "standard_QAOA_p2",
+    "original_FPC_noisy_only",
+    "original_FPC_hybrid_preview",
+    "auxiliary_selection_FPC_V1"
+  ],
+  "primary_metric": "independent_noisy_approximation_ratio",
+  "secondary_metrics": [
+    "optimal_cut_probability",
+    "training_evaluations",
+    "training_shots",
+    "shot_uncertainty",
+    "compiled_two_qubit_gates",
+    "compiled_depth",
+    "runtime_seconds"
+  ],
+  "methodology_notes": [
+    "Record actual costs, not just maximum budgets",
+    "Ideal and noisy calls have different costs",
+    "Report training variability separately from shot uncertainty",
+    "Do not use test results to change selection thresholds",
+    "Record actual compiled circuit resources",
+    "Keep N=5 as a separate depth-sensitivity control"
+  ]
+}

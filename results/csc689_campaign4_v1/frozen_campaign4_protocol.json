@@ -1,0 +1,1114 @@
+{
+  "algorithm_arms": [
+    "standard_QAOA_p2",
+    "original_FPC_noisy_only",
+    "original_FPC_hybrid_preview",
+    "auxiliary_selection_FPC_V1"
+  ],
+  "allocation": {
+    "basis": "Only preflight sample time; NO MaxCut performance was inspected",
+    "fast_secondary": "92003 and 92008: depth2, 2 optimizers, 3 restarts",
+    "primary": "All six graphs: depth1, 2 optimizers, 3 restarts",
+    "slow_secondary": "92000, 92002, 92005, 92007: depth2, COBYLA, restart0",
+    "warning": "Unequal number of restarts and optimizers by graph/depth. Do not pool as balanced factorial or treat restarts as independent graphs."
+  },
+  "candidate_sha256": "157cd652e0b72f07b8683551233589d0f3fb35ab4d5b56bda309bb7cfa0ae90c",
+  "development_pilot": {
+    "depth": 1,
+    "environment": "device_noisy",
+    "graph": "n8_seed3",
+    "optimizer": "COBYLA",
+    "restart": 0
+  },
+  "graphs": [
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92000",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92000,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92002",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92002,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92003",
+      "maxcut_optimum": 17,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92003,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92005",
+      "maxcut_optimum": 20,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92005,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92007",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92007,
+      "selector_candidate_count_not_screened": true
+    },
+    {
+      "degree": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "id": "c4_n10_seed92008",
+      "maxcut_optimum": 19,
+      "n": 10,
+      "new_isomorphism_class_relative_to_c1_c2_c3": true,
+      "seed": 92008,
+      "selector_candidate_count_not_screened": true
+    }
+  ],
+  "primary_contrast": "V1 minus Hybrid FPC, paired per graph/depth/optimizer/restart; graph-level aggregation",
+  "prior_manifest_sha256": {
+    "campaign1": "5280e090a371216f442f4e82f25dd61809231166e12d3a6cbf026f2e82dbec5b",
+    "campaign2": "3bd917e2dc797f684e555944a87a1c1d74f84f84991e681adf86245c2acb55ed",
+    "campaign3": "4a7f90187853f99e5cfd23ef690006af4bac92c2ac476bcb76f3f339cceca3d8"
+  },
+  "settings": {
+    "baseline_max_final_optimizer_calls": 81,
+    "cost_policy": "Record all ideal/noisy calls and shots, including V1 screening",
+    "degree": 5,
+    "depths": [
+      1,
+      2
+    ],
+    "hybrid_ideal_preview_starts": 3,
+    "n": 10,
+    "noise_backend": "FakeGuadalupeV2",
+    "optimizer_methods": [
+      "COBYLA",
+      "SPSA"
+    ],
+    "preview_cap_per_start": 12,
+    "restarts": [
+      0,
+      1,
+      2
+    ],
+    "selector_max_final_optimizer_calls": 72,
+    "selector_noisy_screen_reps_per_candidate": 3,
+    "selector_policy": "original frozen V1, unchanged",
+    "selector_total_objective_budget": 120,
+    "shots_per_validation_rep": 10000,
+    "simulator": "density_matrix",
+    "training_environment": "device_noisy",
+    "training_objective": "CVaR alpha=.95",
+    "training_shots_per_sampled_objective": 1024,
+    "validation_metric": "expected cut divided by exact MaxCut optimum",
+    "validation_repetitions": 5
+  },
+  "source_sha256": {
+    "csc689_campaign2_runner_v1.py": "8c0b9d493b185d7176522910cd1540dbdcb1f18b88e1b1ad25b02b70260c4f6f",
+    "csc689_campaign3_depth_probe_v1.py": "8f165d0f496799218e84f05920b749c243aee59731fc26f6714e98fac2fca3c1",
+    "csc689_campaign3_runner_v1.py": "84ea85e276571b9ef1ab680e0443247a548eecf0d1c53bf7331f3f258408f0e1",
+    "csc689_campaign3_windows_safe_queue_v1.py": "bbca098089bd80a1e05178e7ea01289267857d2f29fc469ab7b2efe792e09e82",
+    "csc689_campaign4_preflight_v1.py": "d8b07443a3047e40feade96cbef797786cd037f3f47e146f72310c042a1198b3",
+    "csc689_campaign4_runner_v1.py": "3584822e05723595724d23a5dea882ef290ea9699e99cd201002e26c97e800b3",
+    "csc689_checkpointed_benchmark_v1.py": "8468f760037afa48484e4b909189eaf824a2b5df8197635919be0cf76c71704a",
+    "csc689_optimizer_budget_pilot_v1.py": "b5767a70f7d18d9b3bcf79c803c195484c5fbfa9d4f71e6105eab1ad77db59b1",
+    "cvar_objective.py": "d2736d4a4f65bb392b84862504e73ad64c4735a1b99ca04ef143e33e822ed04f",
+    "fpc_auxiliary_candidates.py": "4c4d5c38b78e6e6f551af7b52710f0a29f9bd95feec717aa6aec75581cc5e68e",
+    "fpc_auxiliary_selection_policy.py": "b581e921414b98e739485a5d28edef5dde46ee408815c80430a8a7bf250c1705",
+    "fpc_schedules.py": "ef64473afdefa71fdc8f878dfc12256d760ccb370989aaa1560a27eb3f964f1a",
+    "maxcut_classical.py": "faff34a9a2cfb00de50420e115862436be7b7121772930870e2e55599ec4618f",
+    "qaoa_core.py": "8e5d9f7d70636dccc61aa52f6a11cdbb89e70d2b8b5fc1270cd467049dd6a996"
+  },
+  "status": "frozen_before_campaign4_algorithm_performance",
+  "units": [
+    [
+      "c4_n10_seed92000",
+      1,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92000",
+      1,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92000",
+      1,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92000",
+      1,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92000",
+      1,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92000",
+      1,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92002",
+      1,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92002",
+      1,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92002",
+      1,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92002",
+      1,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92002",
+      1,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92002",
+      1,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92003",
+      1,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92003",
+      1,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92003",
+      1,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92003",
+      1,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92003",
+      1,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92003",
+      1,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92005",
+      1,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92005",
+      1,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92005",
+      1,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92005",
+      1,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92005",
+      1,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92005",
+      1,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92007",
+      1,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92007",
+      1,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92007",
+      1,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92007",
+      1,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92007",
+      1,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92007",
+      1,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92008",
+      1,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92008",
+      1,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92008",
+      1,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92008",
+      1,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92008",
+      1,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92008",
+      1,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92003",
+      2,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92003",
+      2,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92003",
+      2,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92003",
+      2,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92003",
+      2,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92003",
+      2,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92008",
+      2,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92008",
+      2,
+      "device_noisy",
+      "COBYLA",
+      1
+    ],
+    [
+      "c4_n10_seed92008",
+      2,
+      "device_noisy",
+      "COBYLA",
+      2
+    ],
+    [
+      "c4_n10_seed92008",
+      2,
+      "device_noisy",
+      "SPSA",
+      0
+    ],
+    [
+      "c4_n10_seed92008",
+      2,
+      "device_noisy",
+      "SPSA",
+      1
+    ],
+    [
+      "c4_n10_seed92008",
+      2,
+      "device_noisy",
+      "SPSA",
+      2
+    ],
+    [
+      "c4_n10_seed92000",
+      2,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92002",
+      2,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92005",
+      2,
+      "device_noisy",
+      "COBYLA",
+      0
+    ],
+    [
+      "c4_n10_seed92007",
+      2,
+      "device_noisy",
+      "COBYLA",
+      0
+    ]
+  ],
+  "version": "CSC689_C4_FROZEN_NOISY_VALIDATION_V1_20261115"
+}
