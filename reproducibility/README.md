@@ -160,3 +160,25 @@ The original experimental archive is required to independently reconstruct the s
 The quick implementation check, C6 self-test and experimental queue dry runs for C2–C6 were successfully tested using the original Python environment.
 
 A complete independent rerun of all six campaigns from a fresh installation has not been performed. Execution times may differ across hardware and software environments.
+
+
+## 9. Verified Reproduction of a Campaign 6 Experimental Condition
+
+An experimental condition from Campaign 6 was independently rerun from a fresh clone of this GitHub repository using the original Python environment.
+
+```bash
+python csc689_campaign6_runner_v1.py --run --graph-id c6_n10_seed97000 --depth 1 --environment device_noisy --optimizer COBYLA --restart 0
+```
+
+| Algorithm | Original ratio | Reproduced ratio |
+|---|---:|---:|
+| V1 | 0.747263 | 0.747263 |
+| Screened No Auxiliary | 0.747263 | 0.747263 |
+| Practical No Auxiliary (72) | 0.747263 | 0.747263 |
+| Practical No Auxiliary (81) | 0.747263 | 0.747263 |
+
+All 14 compared fields matched exactly across the 4 algorithm outcomes, including approximation ratios, measurement uncertainty, optimal-solution probabilities, auxiliary selection, circuit resources, parameter counts, evaluation counts and shot counts.
+
+Execution times were excluded from the comparison since they may vary between runs.
+
+This verifies the reproducibility of the selected device-noisy experimental condition, but does not constitute a complete rerun of all six experimental campaigns.
