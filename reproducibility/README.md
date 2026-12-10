@@ -90,7 +90,38 @@ Each experimental condition compares four algorithm variants.
 
 ## 6. Full Experimental Execution
 
-Campaign 1 uses `csc689_checkpointed_benchmark_v1.py` and its recovery implementation. Graph identifiers are specified in the original benchmark manifest. The held-out experiments require the `--full` argument.
+### Campaign 1
+
+Campaign 1 uses 7 held-out graph instances with 3 restarts per graph and 4 algorithm variants, resulting in 84 algorithm outcomes.
+
+To execute a development-only smoke test:
+
+```powershell
+python csc689_checkpointed_benchmark_v1.py --graph-id n8_seed0 --restart 0
+```
+
+To execute all held-out experimental conditions using PowerShell:
+
+```powershell
+$m = Get-Content results/csc689_benchmark_manifest_v1.json -Raw | ConvertFrom-Json
+
+foreach ($graph in $m.held_out_graphs) {
+    foreach ($restart in 0..2) {
+        python csc689_checkpointed_benchmark_v1.py --graph-id $graph.id --restart $restart --full
+        if ($LASTEXITCODE -ne 0) {
+            throw "Campaign 1 execution failed"
+        }
+    }
+}
+```
+
+The results are saved in `results/csc689_heldout_checkpoints_v1/`.
+
+The original study also used a recovery implementation following an MPS validation failure. The recovery script is included in the repository.
+
+These execution commands are based on the original runner's interface but have not been independently rerun during repository verification.
+
+### Campaigns 2–6
 
 Campaigns 2–6 use the following queue commands:
 
