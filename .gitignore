@@ -9,3 +9,4 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+results/csc689_ideal_reproduction_dev_v1/
